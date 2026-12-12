@@ -1,5 +1,7 @@
 # MAVO Magic Studio
 
+![Project banner](./assets/banner.svg)
+
 A web project for **MAVO Magic Studio** (frontend app).
 
 ## Live / Demo
